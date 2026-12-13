@@ -1,2 +1,65 @@
-# Help-center
-All information available Here
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore everyday clothing, jeans, jackets and women's dresses. Contact us for product details and orders.">
+  <title>Priyanka Rai Clothing Store</title>
+  <style>
+    :root{--ink:#24212a;--muted:#716b76;--accent:#8b416b;--soft:#f8f2f5;--line:#eee7ec}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}.top{background:#241d25;color:#fff;text-align:center;padding:9px 14px;font-size:13px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px max(5%,calc((100% - 1150px)/2));border-bottom:1px solid var(--line)}
+    .brand{font-size:21px;font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}
+    nav{display:flex;gap:22px;font-size:14px;color:#514b55}nav a:hover{color:var(--accent)}
+    .hero{background:linear-gradient(115deg,#f6e9ef,#f8f4f0);padding:72px 6%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
+    .eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.05;margin:14px 0}
+    .hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:510px}
+    .cta{display:inline-block;background:var(--accent);color:#fff;padding:14px 22px;border-radius:4px;margin-top:14px;font-weight:700}
+    .hero-art{min-height:310px;border-radius:12px;background:linear-gradient(145deg,#d9b7c7,#f1dfe6 55%,#c9a6b6);display:flex;align-items:center;justify-content:center;color:#fff;font-size:clamp(28px,4vw,48px);font-weight:800;text-align:center;padding:25px}
+    section{max-width:1150px;margin:auto;padding:58px 5%}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:30px;margin:0 0 9px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}
+    .photo{height:220px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:23px;font-weight:700;color:#604353;background:#f1e6eb}
+    .photo.jacket{background:#e9e5df}.photo.dress{background:#f3e7e1}.details{padding:18px}.details h3{margin:0 0 8px}.details p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+    .about{background:var(--soft);max-width:none;text-align:center}.about-inner{max-width:760px;margin:auto}.about p{color:var(--muted);line-height:1.8}
+    footer{background:#241d25;color:#fff;text-align:center;padding:30px 18px;font-size:14px}footer p{color:#d6cbd3}
+    @media(max-width:700px){header{flex-direction:column}nav{gap:14px;flex-wrap:wrap;justify-content:center}.hero{grid-template-columns:1fr;padding:48px 6%}.hero-art{min-height:210px}.grid{grid-template-columns:1fr}.photo{height:190px}}
+  </style>
+</head>
+<body>
+  <div class="top">Welcome to our clothing store</div>
+  <header>
+    <a class="brand" href="#">PRIYANKA RAI <span>STORE</span></a>
+    <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">Style for every day</div>
+        <h1>Find your<br>everyday style.</h1>
+        <p>Explore clothing styles for different moments, from casual everyday outfits to looks for special occasions.</p>
+        <a class="cta" href="#collection">Explore Collection</a>
+      </div>
+      <div class="hero-art">YOUR STYLE.<br>YOUR CHOICE.</div>
+    </section>
+    <section id="collection">
+      <div class="section-head"><h2>Our Collection</h2><p>Browse some of the clothing categories we offer.</p></div>
+      <div class="grid">
+        <article class="product"><div class="photo">JEANS</div><div class="details"><h3>Jeans</h3><p>Explore casual denim styles for everyday wear.</p></div></article>
+        <article class="product"><div class="photo jacket">WINTER JACKETS</div><div class="details"><h3>Winter Jackets</h3><p>Browse outerwear options for cooler days.</p></div></article>
+        <article class="product"><div class="photo dress">WOMEN'S DRESSES</div><div class="details"><h3>Women's Dresses</h3><p>Discover dress styles for everyday and special occasions.</p></div></article>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="about-inner"><h2>About Our Store</h2><p>Priyanka Rai Store offers clothing products, including jeans, winter jackets, women's dresses and other fashion items. Please contact us to ask about current products, sizes, availability and ordering.</p></div>
+    </section>
+    <section id="contact">
+      <div class="section-head"><h2>Contact Us</h2><p>Want to know more about a product? Get in touch with us.</p>
+      <a class="cta" href="tel:+919973991384">Call Us</a></div>
+      <p style="text-align:center;color:#716b76;font-size:13px">Call us for product details and ordering.</p>
+    </section>
+  </main>
+  <footer><strong>PRIYANKA RAI STORE</strong><p>Clothing and fashion products</p><p>© 2026 Priyanka Rai Store</p></footer>
+</body>
+</html>
