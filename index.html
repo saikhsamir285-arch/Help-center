@@ -1,65 +1,212 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore everyday clothing, jeans, jackets and women's dresses. Contact us for product details and orders.">
-  <title>Priyanka Rai Clothing Store</title>
-  <style>
-    :root{--ink:#24212a;--muted:#716b76;--accent:#8b416b;--soft:#f8f2f5;--line:#eee7ec}
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
-    a{color:inherit;text-decoration:none}.top{background:#241d25;color:#fff;text-align:center;padding:9px 14px;font-size:13px}
-    header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px max(5%,calc((100% - 1150px)/2));border-bottom:1px solid var(--line)}
-    .brand{font-size:21px;font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}
-    nav{display:flex;gap:22px;font-size:14px;color:#514b55}nav a:hover{color:var(--accent)}
-    .hero{background:linear-gradient(115deg,#f6e9ef,#f8f4f0);padding:72px 6%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
-    .eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
-    h1{font-size:clamp(38px,6vw,66px);line-height:1.05;margin:14px 0}
-    .hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:510px}
-    .cta{display:inline-block;background:var(--accent);color:#fff;padding:14px 22px;border-radius:4px;margin-top:14px;font-weight:700}
-    .hero-art{min-height:310px;border-radius:12px;background:linear-gradient(145deg,#d9b7c7,#f1dfe6 55%,#c9a6b6);display:flex;align-items:center;justify-content:center;color:#fff;font-size:clamp(28px,4vw,48px);font-weight:800;text-align:center;padding:25px}
-    section{max-width:1150px;margin:auto;padding:58px 5%}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:30px;margin:0 0 9px}.section-head p{color:var(--muted);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}
-    .photo{height:220px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:23px;font-weight:700;color:#604353;background:#f1e6eb}
-    .photo.jacket{background:#e9e5df}.photo.dress{background:#f3e7e1}.details{padding:18px}.details h3{margin:0 0 8px}.details p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}
-    .about{background:var(--soft);max-width:none;text-align:center}.about-inner{max-width:760px;margin:auto}.about p{color:var(--muted);line-height:1.8}
-    footer{background:#241d25;color:#fff;text-align:center;padding:30px 18px;font-size:14px}footer p{color:#d6cbd3}
-    @media(max-width:700px){header{flex-direction:column}nav{gap:14px;flex-wrap:wrap;justify-content:center}.hero{grid-template-columns:1fr;padding:48px 6%}.hero-art{min-height:210px}.grid{grid-template-columns:1fr}.photo{height:190px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priyanka Rai Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#24212a}
+a{text-decoration:none;color:inherit}
+.top{background:#241d25;color:white;text-align:center;padding:10px}
+header{padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:1px solid #eee}
+.brand{font-size:21px;font-weight:bold}
+.brand span{color:#a34e7d}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{cursor:pointer;font-size:14px}
+nav a:hover{color:#a34e7d}
+.hero{background:linear-gradient(115deg,#f6e9ef,#f8f4f0);padding:55px 7%;text-align:center}
+.hero h1{font-size:42px}
+.hero p{color:#716b76;line-height:1.7}
+.btn{display:inline-block;background:#8b416b;color:white;padding:12px 20px;border:0;border-radius:5px;cursor:pointer;margin:5px;font-weight:bold}
+section{padding:40px 5%;max-width:1150px;margin:auto}
+.heading{text-align:center;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{border:1px solid #eee;border-radius:9px;overflow:hidden;text-align:center}
+.photo{height:200px;background:#f1e6eb;display:flex;align-items:center;justify-content:center;color:#8b416b;font-size:22px;font-weight:bold}
+.photo.jacket{background:#e9e5df;color:#665b50}
+.photo.dress{background:#f3e7e1;color:#925b60}
+.details{padding:14px}
+.details h3{margin:5px}
+.details p{color:#716b76;font-size:14px}
+.order-options{display:none;padding:10px;background:#faf5f8}
+.order-options a{display:block;margin:8px;padding:11px;border-radius:5px;color:white;font-weight:bold}
+.call{background:#3978c5}
+.whatsapp{background:#20a45a}
+.page{display:none}
+.page.active{display:block}
+.about{background:#f8f2f5;text-align:center}
+.back{background:#333}
+footer{background:#241d25;color:white;text-align:center;padding:25px}
+footer p{color:#ddd}
+@media(max-width:700px){
+header{justify-content:center}
+nav{justify-content:center}
+.hero h1{font-size:34px}
+.grid{grid-template-columns:repeat(2,1fr);gap:10px}
+.photo{height:150px;font-size:17px}
+.details{padding:9px}
+.btn{padding:10px 12px;font-size:13px}
+}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <div class="top">Welcome to our clothing store</div>
-  <header>
-    <a class="brand" href="#">PRIYANKA RAI <span>STORE</span></a>
-    <nav><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  </header>
-  <main>
-    <section class="hero" id="home">
-      <div>
-        <div class="eyebrow">Style for every day</div>
-        <h1>Find your<br>everyday style.</h1>
-        <p>Explore clothing styles for different moments, from casual everyday outfits to looks for special occasions.</p>
-        <a class="cta" href="#collection">Explore Collection</a>
-      </div>
-      <div class="hero-art">YOUR STYLE.<br>YOUR CHOICE.</div>
-    </section>
-    <section id="collection">
-      <div class="section-head"><h2>Our Collection</h2><p>Browse some of the clothing categories we offer.</p></div>
-      <div class="grid">
-        <article class="product"><div class="photo">JEANS</div><div class="details"><h3>Jeans</h3><p>Explore casual denim styles for everyday wear.</p></div></article>
-        <article class="product"><div class="photo jacket">WINTER JACKETS</div><div class="details"><h3>Winter Jackets</h3><p>Browse outerwear options for cooler days.</p></div></article>
-        <article class="product"><div class="photo dress">WOMEN'S DRESSES</div><div class="details"><h3>Women's Dresses</h3><p>Discover dress styles for everyday and special occasions.</p></div></article>
-      </div>
-    </section>
-    <section class="about" id="about">
-      <div class="about-inner"><h2>About Our Store</h2><p>Priyanka Rai Store offers clothing products, including jeans, winter jackets, women's dresses and other fashion items. Please contact us to ask about current products, sizes, availability and ordering.</p></div>
-    </section>
-    <section id="contact">
-      <div class="section-head"><h2>Contact Us</h2><p>Want to know more about a product? Get in touch with us.</p>
-      <a class="cta" href="tel:+919973991384">Call Us</a></div>
-      <p style="text-align:center;color:#716b76;font-size:13px">Call us for product details and ordering.</p>
-    </section>
-  </main>
-  <footer><strong>PRIYANKA RAI STORE</strong><p>Clothing and fashion products</p><p>© 2026 Priyanka Rai Store</p></footer>
+
+<div class="top">Welcome to Priyanka Rai Clothing Store</div>
+
+<header>
+<a class="brand" href="#" onclick="showPage('home')">PRIYANKA RAI <span>STORE</span></a>
+<nav>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('jeans')">Jeans</a>
+<a onclick="showPage('jackets')">Winter Jackets</a>
+<a onclick="showPage('dresses')">Women's Dresses</a>
+<a onclick="showPage('about')">About Our Store</a>
+</nav>
+</header>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active">
+<div class="hero">
+<h1>Find Your Everyday Style</h1>
+<p>Discover the latest fashion collections at Priyanka Rai Store.</p>
+<button class="btn" onclick="showPage('jeans')">Explore Collection</button>
+</div>
+
+<section>
+<div class="heading"><h2>Our Collection</h2><p>Choose your favourite category</p></div>
+<div class="grid">
+<div class="product" onclick="showPage('jeans')">
+<div class="photo">JEANS</div>
+<div class="details"><h3>Jeans</h3><button class="btn">View Products</button></div>
+</div>
+<div class="product" onclick="showPage('jackets')">
+<div class="photo jacket">WINTER JACKETS</div>
+<div class="details"><h3>Winter Jackets</h3><button class="btn">View Products</button></div>
+</div>
+<div class="product" onclick="showPage('dresses')">
+<div class="photo dress">WOMEN'S DRESSES</div>
+<div class="details"><h3>Women's Dresses</h3><button class="btn">View Products</button></div>
+</div>
+</div>
+</section>
+</div>
+
+<!-- JEANS PAGE -->
+<div id="jeans" class="page">
+<section>
+<button class="btn back" onclick="showPage('home')">← Back Home</button>
+<div class="heading"><h2>Jeans Collection</h2><p>Explore our Jeans products</p></div>
+<div class="grid" id="jeans-products"></div>
+</section>
+</div>
+
+<!-- JACKETS PAGE -->
+<div id="jackets" class="page">
+<section>
+<button class="btn back" onclick="showPage('home')">← Back Home</button>
+<div class="heading"><h2>Winter Jackets Collection</h2><p>Explore our Winter Jackets</p></div>
+<div class="grid" id="jackets-products"></div>
+</section>
+</div>
+
+<!-- DRESSES PAGE -->
+<div id="dresses" class="page">
+<section>
+<button class="btn back" onclick="showPage('home')">← Back Home</button>
+<div class="heading"><h2>Women's Dresses Collection</h2><p>Explore our beautiful dresses</p></div>
+<div class="grid" id="dresses-products"></div>
+</section>
+</div>
+
+<!-- ABOUT PAGE -->
+<div id="about" class="page">
+<section class="about">
+<button class="btn back" onclick="showPage('home')">← Back Home</button>
+<h2>About Our Store</h2>
+<p>Welcome to Priyanka Rai Store!</p>
+<p>We offer Jeans, Winter Jackets, Women's Dresses and other fashion products.</p>
+<p>Contact us for product details, sizes, availability and orders.</p>
+<button class="btn" onclick="showPage('home')">Explore Store</button>
+</section>
+</div>
+
+<footer>
+<strong>PRIYANKA RAI STORE</strong>
+<p>Clothing and Fashion Products</p>
+<p>Contact: +91 9973991384</p>
+<p>© 2026 Priyanka Rai Store</p>
+</footer>
+
+<script>
+const phone="919973991384";
+
+const products={
+jeans:[
+"Classic Blue Jeans","Black Slim Jeans","Wide Leg Jeans",
+"Skinny Fit Jeans","Straight Fit Jeans","Denim Jeans",
+"High Waist Jeans","Casual Blue Jeans","Regular Fit Jeans"
+],
+jackets:[
+"Black Winter Jacket","Hooded Jacket","Puffer Jacket",
+"Stylish Winter Jacket","Casual Jacket","Warm Wool Jacket",
+"Zip-Up Jacket","Winter Coat","Fashion Jacket"
+],
+dresses:[
+"Floral Dress","Party Wear Dress","Casual Dress",
+"Long Maxi Dress","Summer Dress","Black Dress",
+"Elegant Dress","Printed Dress","Fashion Dress"
+]
+};
+
+const containerNames={
+jeans:"jeans-products",
+jackets:"jackets-products",
+dresses:"dresses-products"
+};
+
+function makeProducts(){
+Object.keys(products).forEach(category=>{
+const container=document.getElementById(containerNames[category]);
+products[category].forEach((name,index)=>{
+const id=category+index;
+const item=document.createElement("article");
+item.className="product";
+item.innerHTML=`
+<div class="photo ${category==='jackets'?'jacket':category==='dresses'?'dress':''}">
+${name}
+</div>
+<div class="details">
+<h3>${name}</h3>
+<p>Contact us for price and availability.</p>
+<button class="btn" onclick="toggleOrder('${id}')">Order Now</button>
+<div class="order-options" id="${id}">
+<a class="whatsapp" target="_blank"
+href="https://wa.me/${phone}?text=${encodeURIComponent('Hello Priyanka Rai Store, I want to order '+name+'. Please share price and details.')}">
+WhatsApp Order
+</a>
+<a class="call" href="tel:+919973991384">Call Now</a>
+</div>
+</div>`;
+container.appendChild(item);
+});
+});
+}
+
+function toggleOrder(id){
+const box=document.getElementById(id);
+box.style.display=box.style.display==="block"?"none":"block";
+}
+
+function showPage(page){
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById(page).classList.add("active");
+window.scrollTo(0,0);
+}
+
+makeProducts();
+</script>
 </body>
 </html>
