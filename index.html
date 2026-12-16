@@ -1,1 +1,111 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#8d174b">
+<title>PRIYANKA COSMETIC | Beauty & Care Store</title>
+<meta name="description" content="Discover beauty, skincare, makeup, haircare and fragrance essentials at PRIYANKA COSMETIC. Contact us to order.">
+<style>
+:root{--wine:#8d174b;--pink:#d52b76;--rose:#fff0f5;--ink:#251923;--muted:#786a73;--line:#f0dce5;--white:#fff;--gold:#b58a54}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif}
+a{color:inherit}.announcement{background:var(--wine);color:#fff;text-align:center;padding:9px 14px;font-size:12px;letter-spacing:.25px}
+.header{max-width:1400px;margin:auto;padding:18px 4%;display:grid;grid-template-columns:260px minmax(180px,1fr) auto;align-items:center;gap:24px}
+.brand{font-family:Georgia,serif;color:var(--wine);font-size:27px;font-weight:bold;letter-spacing:.3px;line-height:1}.brand span{display:block;font:10px Arial,sans-serif;letter-spacing:5px;color:#6c5260;margin-top:7px}
+.search{display:flex;border:1px solid #ead6df;border-radius:30px;overflow:hidden;background:#fff}.search input{border:0;outline:0;padding:13px 18px;min-width:0;flex:1;font-size:14px}.search button{border:0;background:var(--wine);color:#fff;padding:0 22px;font-size:17px;cursor:pointer}
+.headerActions{display:flex;align-items:center;gap:16px;font-size:13px}.headerActions a{text-decoration:none}.headerActions .contact{font-weight:bold;color:var(--wine)}
+.navWrap{border-top:1px solid #f6eaf0;border-bottom:1px solid #f6eaf0;background:#fff}.nav{max-width:1400px;margin:auto;padding:0 4%;display:flex;gap:30px;overflow:auto;white-space:nowrap}.nav a{padding:15px 0;text-decoration:none;font-size:13px;font-weight:700;color:#513443}.nav a:hover{color:var(--pink)}
+.hero{background:linear-gradient(105deg,#fae5ed 0%,#fff8fa 58%,#f3d9e4 100%);min-height:420px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:48px max(5%,calc((100% - 1280px)/2));overflow:hidden;gap:30px}
+.heroCopy{max-width:590px}.eyebrow{color:var(--wine);font-size:11px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase}.hero h1{font:clamp(38px,5vw,66px)/1.03 Georgia,serif;margin:16px 0;color:#2c1d26}.hero h1 em{font-style:normal;color:var(--pink)}.hero p{font-size:16px;line-height:1.8;color:#695761;max-width:510px}.primaryBtn{display:inline-block;margin-top:15px;background:var(--wine);color:white;text-decoration:none;border-radius:28px;padding:15px 27px;font-size:13px;font-weight:800;letter-spacing:.3px;box-shadow:0 8px 20px #8d174b28}.heroVisual{height:330px;position:relative;border-radius:48% 48% 18px 18px;overflow:hidden;box-shadow:0 20px 45px #7c36521c}.heroVisual img{width:100%;height:100%;object-fit:cover}.heroTag{position:absolute;bottom:18px;left:18px;background:#ffffffeb;border-radius:12px;padding:12px 16px;font-size:12px;font-weight:bold;color:var(--wine)}
+.trust{max-width:1300px;margin:0 auto;padding:22px 4%;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.trustItem{display:flex;justify-content:center;align-items:center;gap:10px;padding:10px;color:#5d4854;font-size:12px;border-right:1px solid var(--line)}.trustItem:last-child{border:0}.trustIcon{font-size:20px;color:var(--pink)}
+.section{max-width:1400px;margin:auto;padding:44px 4%}.sectionHead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px}.kicker{font-size:10px;color:var(--pink);font-weight:800;letter-spacing:2px;text-transform:uppercase}.section h2{font:34px Georgia,serif;margin:7px 0 0}.sectionHead p{color:var(--muted);font-size:12px;margin:0}
+.categoryGrid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}.category{border:1px solid var(--line);background:#fff;border-radius:15px;padding:9px;cursor:pointer;text-align:left;transition:.2s}.category:hover{transform:translateY(-4px);box-shadow:0 12px 25px #6b294011}.category img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block}.category b{display:block;padding:10px 4px 3px;font-size:13px}
+.featureBanner{margin:4px auto 12px;max-width:1320px;padding:0 4%}.featureInner{background:#f9edf2;border-radius:18px;display:flex;justify-content:space-between;align-items:center;padding:28px 34px;gap:20px}.featureInner h3{font:25px Georgia,serif;margin:0 0 7px}.featureInner p{margin:0;color:#745e69;font-size:13px}.featureInner a{background:#fff;color:var(--wine);padding:12px 19px;border-radius:25px;text-decoration:none;font-weight:bold;font-size:12px;white-space:nowrap}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}.filters input,.filters select{border:1px solid #e8d7df;border-radius:9px;padding:12px 14px;background:#fff;font-size:13px;outline-color:var(--pink)}.filters input{flex:1;min-width:190px}.filters select{min-width:155px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.product{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.2s;min-width:0}.product:hover{transform:translateY(-3px);box-shadow:0 12px 28px #5d27390e}.productImage{position:relative;background:#fbf7f8;overflow:hidden}.productImage img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .4s}.product:hover .productImage img{transform:scale(1.04)}.pill{position:absolute;top:12px;left:12px;background:#fff;color:var(--wine);padding:6px 9px;border-radius:20px;font-size:9px;font-weight:800;letter-spacing:.6px}.productInfo{padding:14px}.productCategory{color:var(--pink);font-size:9px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}.productName{font-size:14px;font-weight:700;line-height:1.4;margin:7px 0 8px;min-height:39px}.productDesc{font-size:11px;color:var(--muted);line-height:1.5;min-height:30px}.priceRow{display:flex;align-items:center;justify-content:space-between;margin:12px 0}.price{font-size:13px;font-weight:800;color:var(--wine)}.orderBtn{width:100%;border:0;background:var(--wine);color:#fff;border-radius:8px;padding:12px 8px;font-weight:800;font-size:12px;cursor:pointer}.orderBtn:hover,.primaryBtn:hover{background:var(--pink)}
+.pager{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:25px}.pager button{border:1px solid var(--line);background:white;border-radius:8px;padding:10px 16px;cursor:pointer}.pager button:disabled{opacity:.35;cursor:not-allowed}.pager span{font-size:12px;color:var(--muted)}
+.about{background:#fff7fa;border-top:1px solid #f4e5eb;border-bottom:1px solid #f4e5eb}.aboutInner{max-width:1300px;margin:auto;padding:48px 4%;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about h2{font:34px Georgia,serif;margin:8px 0 12px}.about p{color:#6e5c66;line-height:1.8;font-size:14px}.aboutPhoto{width:100%;height:260px;object-fit:cover;border-radius:16px}
+.footer{background:#291b25;color:#f8eaf0;padding:38px 4% 22px}.footerInner{max-width:1300px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.footer h3{font:22px Georgia,serif;margin:0 0 12px}.footer p,.footer a{font-size:12px;line-height:1.9;color:#e6cbd7}.footer a{display:block;text-decoration:none}.copyright{max-width:1300px;margin:25px auto 0;padding-top:17px;border-top:1px solid #543746;text-align:center;color:#c9aebb;font-size:11px}
+.modal{position:fixed;inset:0;background:#1b1019a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:99}.modal.show{display:flex}.modalBox{width:min(390px,100%);background:#fff;border-radius:17px;padding:24px;position:relative;text-align:center;box-shadow:0 20px 60px #0003}.modalBox h3{font:25px Georgia,serif;margin:4px 0 8px}.modalBox p{font-size:13px;color:var(--muted);line-height:1.5}.close{position:absolute;right:13px;top:10px;border:0;background:none;font-size:25px;cursor:pointer;color:#705766}.choice{display:block;text-decoration:none;padding:13px;border-radius:9px;margin-top:10px;font-size:13px;font-weight:800}.callChoice{background:var(--wine);color:#fff}.waChoice{background:#e7f8ed;color:#176b39}
+@media(max-width:950px){.header{grid-template-columns:1fr;gap:12px;text-align:center}.brand span{letter-spacing:4px}.headerActions{justify-content:center}.hero{padding:38px 5%;min-height:340px}.heroVisual{height:270px}.categoryGrid{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.announcement{font-size:10px}.header{padding:14px 4%;gap:10px}.brand{font-size:23px}.headerActions{font-size:12px}.nav{gap:22px}.nav a{padding:13px 0;font-size:12px}.hero{display:block;min-height:0;padding:30px 5% 24px}.hero h1{font-size:40px}.hero p{font-size:13px;line-height:1.65;max-width:95%}.heroVisual{height:185px;margin-top:22px;border-radius:16px}.trust{padding:14px 3%;gap:4px}.trustItem{font-size:9px;gap:5px;padding:7px 3px;text-align:center;display:block}.trustIcon{display:block;font-size:17px;margin-bottom:4px}.section{padding:30px 3%}.section h2{font-size:27px}.sectionHead p{font-size:10px}.categoryGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.category{padding:6px;border-radius:10px}.category b{font-size:11px;padding:7px 2px 2px}.featureBanner{padding:0 3%}.featureInner{padding:19px;border-radius:13px;display:block}.featureInner h3{font-size:21px}.featureInner p{font-size:11px;margin-bottom:12px}.featureInner a{display:inline-block}.filters{gap:7px}.filters input{width:100%;flex-basis:100%}.filters select{flex:1;min-width:0}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.product{border-radius:10px}.productInfo{padding:9px}.productName{font-size:12px;min-height:34px}.productDesc{font-size:10px;min-height:28px}.price{font-size:12px}.orderBtn{font-size:11px;padding:10px 4px}.aboutInner{padding:32px 4%;grid-template-columns:1fr;gap:15px}.about h2{font-size:28px}.about p{font-size:13px}.aboutPhoto{height:190px}.footerInner{grid-template-columns:1fr;gap:18px}.footer{padding:30px 5% 18px}}
+</style>
+</head>
+<body>
+<div class="announcement">BEAUTY • SKINCARE • MAKEUP &nbsp; | &nbsp; Easy ordering by phone or WhatsApp</div>
+<header class="header">
+  <a class="brand" href="#home" style="text-decoration:none">PRIYANKA COSMETIC<span>BEAUTY & CARE STORE</span></a>
+  <div class="search"><input id="topSearch" type="search" placeholder="Search skincare, lipstick, perfume..." oninput="syncSearch(this.value)"><button onclick="goProducts()">⌕</button></div>
+  <div class="headerActions"><a href="#products">Shop</a><a class="contact" href="https://wa.me/919973991384" target="_blank">WhatsApp Us</a></div>
+</header>
+<div class="navWrap"><nav class="nav"><a href="#home">HOME</a><a href="#categories">CATEGORIES</a><a href="#products">ALL PRODUCTS</a><a href="#about">ABOUT US</a><a href="tel:+919973991384">CALL US</a></nav></div>
+<main>
+<section class="hero" id="home">
+ <div class="heroCopy"><div class="eyebrow">Your beauty, your confidence</div><h1>Beauty begins<br>with <em>you.</em></h1><p>Explore a curated range of skincare, makeup, haircare and fragrance essentials at PRIYANKA COSMETIC.</p><a class="primaryBtn" href="#products">EXPLORE PRODUCTS&nbsp; →</a></div>
+ <div class="heroVisual"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1100&q=85" alt="Skincare and beauty products"><div class="heroTag">A little care. A lot of glow.</div></div>
+</section>
+<div class="trust">
+ <div class="trustItem"><span class="trustIcon">✦</span>Beauty & personal care</div>
+ <div class="trustItem"><span class="trustIcon">♡</span>Easy phone ordering</div>
+ <div class="trustItem"><span class="trustIcon">☎</span>Direct customer assistance</div>
+</div>
+<section class="section" id="categories">
+ <div class="sectionHead"><div><div class="kicker">Browse your favourites</div><h2>Shop by category</h2></div><p>Find your beauty essentials</p></div>
+ <div class="categoryGrid" id="categoryGrid"></div>
+</section>
+<div class="featureBanner"><div class="featureInner"><div><h3>Find your everyday beauty essentials</h3><p>Choose a product and contact us to confirm price and availability.</p></div><a href="#products">VIEW COLLECTION</a></div></div>
+<section class="section" id="products">
+ <div class="sectionHead"><div><div class="kicker">Our collection</div><h2>Featured products</h2></div><p id="count">Products</p></div>
+ <div class="filters"><input id="productSearch" type="search" placeholder="Search product name..." oninput="render(1)"><select id="categoryFilter" onchange="render(1)"><option value="All">All categories</option><option>Skin Care</option><option>Makeup</option><option>Lip Care</option><option>Hair Care</option><option>Fragrance</option><option>Bath & Body</option></select></div>
+ <div class="products" id="productGrid"></div>
+ <div class="pager"><button id="prev" onclick="render(page-1)">← Previous</button><span id="pageLabel">Page 1</span><button id="next" onclick="render(page+1)">Next →</button></div>
+</section>
+<section class="about" id="about"><div class="aboutInner"><div><div class="kicker">Welcome to our store</div><h2>About PRIYANKA COSMETIC</h2><p>PRIYANKA COSMETIC is a beauty and personal care store showcasing a selection of skincare, makeup, haircare, fragrance and everyday beauty essentials.</p><p>For product details, current price, stock and ordering, contact us directly by phone or WhatsApp. We will be happy to assist with your enquiry.</p><a class="primaryBtn" href="tel:+919973991384">CONTACT OUR STORE</a></div><img class="aboutPhoto" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85" alt="Makeup and beauty collection"></div></section>
+</main>
+<footer class="footer"><div class="footerInner"><div><h3>PRIYANKA COSMETIC</h3><p>Beauty & Care Store<br>Discover beauty and personal care essentials.</p></div><div><h3>Quick links</h3><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">All products</a><a href="#about">About us</a></div><div><h3>Contact</h3><a href="tel:+919973991384">Call: +91 9973991384</a><a href="https://wa.me/919973991384" target="_blank">WhatsApp: +91 9973991384</a><p>For price, stock and order enquiries.</p></div></div><div class="copyright">© <span id="year"></span> PRIYANKA COSMETIC. All rights reserved.</div></footer>
+<div class="modal" id="orderModal" onclick="if(event.target===this)closeOrder()"><div class="modalBox"><button class="close" onclick="closeOrder()">×</button><div style="font-size:28px;color:#d52b76">♡</div><h3>Place your enquiry</h3><p id="modalProduct">Choose how you would like to contact PRIYANKA COSMETIC.</p><a class="choice callChoice" id="callLink" href="tel:+919973991384">☎ &nbsp; Call now</a><a class="choice waChoice" id="waLink" href="#" target="_blank">WhatsApp &nbsp; →</a></div></div>
+<script>
+const PHONE="919973991384";
+const categories=[
+{name:"Skin Care",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80"},
+{name:"Makeup",img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=500&q=80"},
+{name:"Lip Care",img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=500&q=80"},
+{name:"Hair Care",img:"https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=500&q=80"},
+{name:"Fragrance",img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=500&q=80"},
+{name:"Bath & Body",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=500&q=80"}
+];
+const products=[
+["Velvet Matte Lipstick","Lip Care","Smooth matte colour for a polished look.","https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=82"],
+["Daily Hydration Face Cream","Skin Care","A daily skincare essential for your routine.","https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=82"],
+["Makeup Brush Collection","Makeup","Beauty tools for blending and finishing.","https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=82"],
+["Floral Eau de Parfum","Fragrance","A graceful fragrance for everyday moments.","https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=82"],
+["Nourishing Hair Care","Hair Care","Care essentials for your hair routine.","https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=700&q=82"],
+["Beauty Makeup Palette","Makeup","A versatile colour selection for your look.","https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=82"],
+["Skin Care Essentials","Skin Care","Simple essentials for daily skin care.","https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=82"],
+["Luxury Perfume Bottle","Fragrance","An elegant fragrance selection.","https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=82"],
+["Lip Colour Collection","Lip Care","Choose a finish that suits your style.","https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=82"],
+["Face Serum","Skin Care","A skincare step to complete your routine.","https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=82"],
+["Everyday Makeup","Makeup","Beauty favourites for everyday styling.","https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=82"],
+["Body Care Collection","Bath & Body","Personal care essentials for daily use.","https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=82"]
+];
+let page=1;const perPage=12;
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("categoryGrid").innerHTML=categories.map(c=>`<button class="category" onclick="chooseCategory('${c.name}')"><img src="${c.img}" alt="${c.name}" loading="lazy"><b>${c.name}</b></button>`).join("");
+function syncSearch(v){document.getElementById("productSearch").value=v;render(1)}
+function goProducts(){document.getElementById("products").scrollIntoView({behavior:"smooth"});render(1)}
+function chooseCategory(c){document.getElementById("categoryFilter").value=c;render(1);goProducts()}
+function render(p){
+ const q=document.getElementById("productSearch").value.toLowerCase().trim(),cat=document.getElementById("categoryFilter").value;
+ const filtered=products.filter(x=>(cat==="All"||x[1]===cat)&&(!q||(x[0]+" "+x[1]+" "+x[2]).toLowerCase().includes(q)));
+ const pages=Math.max(1,Math.ceil(filtered.length/perPage));page=Math.max(1,Math.min(p,pages));
+ const shown=filtered.slice((page-1)*perPage,page*perPage);
+ document.getElementById("productGrid").innerHTML=shown.map((x,i)=>`<article class="product"><div class="productImage"><img src="${x[3]}" alt="${x[0]}" loading="lazy"><span class="pill">BEAUTY PICK</span></div><div class="productInfo"><div class="productCategory">${x[1]}</div><div class="productName">${x[0]}</div><div class="productDesc">${x[2]}</div><div class="priceRow"><span class="price">Price on enquiry</span></div><button class="orderBtn" onclick="openOrder('${x[0].replace(/'/g,"\\'")}')">ORDER / ENQUIRE</button></div></article>`).join("")||"<p>No products found. Try another search.</p>";
+ document.getElementById("count").textContent=filtered.length+" products shown";document.getElementById("pageLabel").textContent="Page "+page+" of "+pages;document.getElementById("prev").disabled=page===1;document.getElementById("next").disabled=page===pages;
+}
+function openOrder(name){const msg=encodeURIComponent("Hello PRIYANKA COSMETIC, I would like to enquire about: "+name+". Please share the price and availability.");document.getElementById("modalProduct").textContent="Product: "+name+". Choose Call or WhatsApp to continue.";document.getElementById("waLink").href="https://wa.me/"+PHONE+"?text="+msg;document.getElementById("orderModal").classList.add("show")}
+function closeOrder(){document.getElementById("orderModal").classList.remove("show")}
+render(1);
+</script>
+</body>
+</html>
