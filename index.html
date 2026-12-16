@@ -1,423 +1,173 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PRIYANKA COSMETIC | Beauty Store</title>
-<meta name="description" content="Priyanka Cosmetic - Explore skincare, makeup, beauty and personal care products. Contact us for product details and orders.">
-
+<meta name="description" content="Shop beauty, skincare, makeup, haircare and personal care products at PRIYANKA COSMETIC.">
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#30242b;background:#fff}
-.top{background:#39232f;color:white;text-align:center;padding:10px;font-size:13px}
-header{padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:1px solid #eee}
-.brand{font-size:23px;font-weight:bold;color:#422438;text-decoration:none}
-.brand span{color:#c15b89}
-nav{display:flex;gap:14px;flex-wrap:wrap}
-nav a{cursor:pointer;color:#44333d;text-decoration:none;font-size:14px}
-.hero{background:linear-gradient(120deg,#f8dce9,#fff0e9);padding:65px 6%;text-align:center}
-.hero h1{font-size:38px;margin:10px}
-.hero p{color:#684e5b}
-.btn{display:inline-block;background:#a94472;color:white;padding:12px 20px;border:0;border-radius:5px;cursor:pointer;margin:5px;font-weight:bold;text-decoration:none}
-section{padding:35px 5%;max-width:1250px;margin:auto}
-.heading{text-align:center;margin-bottom:25px}
+:root{--plum:#432536;--pink:#b84d7d;--soft:#fff3f8;--ink:#302630;--muted:#786b73}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#fff}
+.topbar{background:var(--plum);color:#fff;text-align:center;padding:9px;font-size:13px}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 12px #2c14200d;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:800;color:var(--plum);text-decoration:none}.brand span{color:var(--pink)}
+nav{display:flex;gap:14px;flex-wrap:wrap}nav button{border:0;background:none;color:#4d3b45;cursor:pointer;font-weight:600;padding:7px}
+.hero{padding:55px 6%;text-align:center;background:linear-gradient(120deg,#f8dce9,#fff6ef)}
+.hero h1{font-size:clamp(28px,5vw,44px);margin:8px 0;color:var(--plum)}.hero p{color:#715c68}
+.btn{border:0;border-radius:7px;padding:11px 17px;background:var(--pink);color:white;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.dark{background:var(--plum)}.wrap{max-width:1200px;margin:auto;padding:30px 5%}
+.section-title{text-align:center;margin:0 0 8px;color:var(--plum)}.sub{text-align:center;color:var(--muted);margin:0 0 22px}
 .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.cat{padding:22px 8px;background:#fff0f5;border-radius:9px;text-align:center;cursor:pointer;font-weight:bold}
-.cat:hover{background:#f8dce9}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-.product{border:1px solid #eee;border-radius:9px;overflow:hidden;text-align:center;background:white}
-.photo{width:100%;height:220px;object-fit:cover;display:block;background:#f8eaf0}
-.details{padding:12px}
-.details h3{font-size:15px;margin:8px 0}
-.details p{color:#777;font-size:13px}
-.order-options{display:none;padding:8px;background:#fff5f8}
-.order-options a{display:block;margin:8px;padding:11px;border-radius:5px;color:white;font-weight:bold;text-decoration:none;font-size:13px}
-.call{background:#3978c5}
-.whatsapp{background:#20a45a}
-.page{display:none}
-.page.active{display:block}
-footer{background:#39232f;color:white;text-align:center;padding:25px}
-footer p{color:#eee;font-size:13px}
-.back{background:#44333d}
-.search{width:100%;padding:13px;border:1px solid #ddd;border-radius:6px;margin-bottom:20px;font-size:15px}
-.about{background:#fff3f7;text-align:center;border-radius:10px;padding:25px}
-@media(max-width:750px){
-header{justify-content:center}
-nav{justify-content:center}
-.hero h1{font-size:30px}
-.grid{grid-template-columns:repeat(2,1fr);gap:10px}
-.categories{grid-template-columns:repeat(2,1fr)}
-.photo{height:175px}
-}
-@media(max-width:380px){
-.grid{grid-template-columns:1fr}
-}
+.category{border:1px solid #f1dce6;background:var(--soft);padding:17px 8px;border-radius:10px;text-align:center;font-weight:700;cursor:pointer}
+.category:hover{background:#f8dfeb}
+.toolbar{display:grid;grid-template-columns:1fr 190px;gap:10px;margin:20px 0}
+input,select{width:100%;padding:13px;border:1px solid #e3d7de;border-radius:8px;font-size:15px;background:white}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.product{border:1px solid #eee0e7;border-radius:11px;overflow:hidden;background:white;min-width:0;box-shadow:0 3px 12px #321b2808}
+.product img{display:block;width:100%;height:190px;object-fit:cover;background:#fff0f6}
+.details{padding:12px}.details h3{font-size:14px;margin:2px 0 7px;min-height:34px}.details p{font-size:12px;color:var(--muted);margin:0 0 10px}
+.order-options{display:none;padding:8px;background:#fff5f8}.order-options a{display:block;text-align:center;margin:7px 0;padding:10px;border-radius:6px;color:white;text-decoration:none;font-weight:700;font-size:13px}
+.call{background:#3978c5}.whatsapp{background:#20a45a}
+.pagination{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:25px 0}
+.pagination button{border:1px solid var(--pink);background:white;color:var(--pink);padding:9px 13px;border-radius:6px;cursor:pointer}.pagination button:disabled{opacity:.4;cursor:not-allowed}
+.info{background:var(--soft);padding:24px;border-radius:12px;text-align:center}
+footer{background:var(--plum);color:#fff;text-align:center;padding:25px}footer p{font-size:13px;color:#f2e8ed}
+.hidden{display:none!important}
+@media(max-width:850px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.categories{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){header{justify-content:center}nav{justify-content:center;gap:5px}.toolbar{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product img{height:150px}.details{padding:9px}.hero{padding:40px 5%}}
+@media(max-width:350px){.product-grid{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
-
-<div class="top">Welcome to PRIYANKA COSMETIC | Beauty & Skincare Store</div>
-
+<div class="topbar">PRIYANKA COSMETIC · Beauty, Skincare & Personal Care</div>
 <header>
-<a class="brand" href="#" onclick="showPage('home')">
-PRIYANKA <span>COSMETIC</span>
-</a>
+<a class="brand" href="#" onclick="showHome();return false">PRIYANKA <span>COSMETIC</span></a>
 <nav>
-<a onclick="showPage('home')">Home</a>
-<a onclick="showPage('skincare')">Skin Care</a>
-<a onclick="showPage('makeup')">Makeup</a>
-<a onclick="showPage('lips')">Lip Products</a>
-<a onclick="showPage('hair')">Hair Care</a>
-<a onclick="showPage('about')">About Us</a>
+<button onclick="showHome()">Home</button>
+<button onclick="showCategory('skincare')">Skin Care</button>
+<button onclick="showCategory('makeup')">Makeup</button>
+<button onclick="showCategory('lips')">Lip Products</button>
+<button onclick="showCategory('hair')">Hair Care</button>
+<button onclick="showCategory('perfume')">Perfumes</button>
 </nav>
 </header>
-
-<!-- HOME -->
-<div id="home" class="page active">
-<div class="hero">
+<main id="homePage">
+<section class="hero">
 <h1>Discover Your Beauty</h1>
-<p>Explore beauty, skincare and cosmetic products at PRIYANKA COSMETIC.</p>
-<button class="btn" onclick="showPage('all')">Explore Products</button>
-</div>
-
-<section>
-<div class="heading">
-<h2>Shop By Category</h2>
-<p>Explore our beauty collections</p>
-</div>
-
+<p>Explore our beauty and personal care collection.</p>
+<button class="btn" onclick="showAll()">Explore Products</button>
+</section>
+<section class="wrap">
+<h2 class="section-title">Shop by Category</h2><p class="sub">Choose a collection to browse</p>
 <div class="categories">
-<div class="cat" onclick="showPage('skincare')">Skin Care</div>
-<div class="cat" onclick="showPage('makeup')">Makeup</div>
-<div class="cat" onclick="showPage('lips')">Lip Products</div>
-<div class="cat" onclick="showPage('hair')">Hair Care</div>
-<div class="cat" onclick="showPage('face')">Face Wash</div>
-<div class="cat" onclick="showPage('perfume')">Perfumes</div>
-<div class="cat" onclick="showPage('nails')">Nail Care</div>
-<div class="cat" onclick="showPage('all')">All Products</div>
+<div class="category" onclick="showCategory('skincare')">Skin Care</div>
+<div class="category" onclick="showCategory('makeup')">Makeup</div>
+<div class="category" onclick="showCategory('lips')">Lip Products</div>
+<div class="category" onclick="showCategory('hair')">Hair Care</div>
+<div class="category" onclick="showCategory('face')">Face Wash</div>
+<div class="category" onclick="showCategory('perfume')">Perfumes</div>
+<div class="category" onclick="showCategory('nails')">Nail Care</div>
+<div class="category" onclick="showAll()">All Products</div>
 </div>
 </section>
-
-<section>
-<div class="heading">
-<h2>Popular Products</h2>
-<p>Explore our cosmetic collection</p>
-</div>
-<div class="grid" id="home-products"></div>
+<section class="wrap">
+<h2 class="section-title">Popular Products</h2><p class="sub">A selection from our catalogue</p>
+<div id="popularGrid" class="product-grid"></div>
+<div style="text-align:center;margin-top:22px"><button class="btn" onclick="showAll()">View All Products</button></div>
 </section>
+</main>
+<main id="catalogPage" class="wrap hidden">
+<button class="btn dark" onclick="showHome()">← Home</button>
+<h2 id="catalogTitle" class="section-title" style="margin-top:20px">All Products</h2>
+<p class="sub" id="catalogCount"></p>
+<div class="toolbar">
+<input id="searchBox" type="search" placeholder="Search products..." oninput="applySearch()">
+<select id="sortBox" onchange="applySearch()"><option value="default">Sort: Recommended</option><option value="az">Name: A to Z</option><option value="za">Name: Z to A</option></select>
 </div>
-
-<!-- PRODUCT PAGES -->
-<div id="all" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">All Beauty Products</h2>
-<input class="search" id="search-all" placeholder="Search products..." oninput="render('all')">
-<div class="grid" id="all-products"></div>
+<div id="productGrid" class="product-grid"></div>
+<div id="pagination" class="pagination"></div>
+</main>
+<section id="aboutSection" class="wrap">
+<div class="info"><h2>About PRIYANKA COSMETIC</h2><p>Browse our cosmetic, skincare, makeup, haircare and personal care catalogue. Contact us directly for current price, stock and product details.</p></div>
 </section>
-</div>
-
-<div id="skincare" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Skin Care Collection</h2>
-<div class="grid" id="skincare-products"></div>
-</section>
-</div>
-
-<div id="makeup" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Makeup Collection</h2>
-<div class="grid" id="makeup-products"></div>
-</section>
-</div>
-
-<div id="lips" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Lip Products</h2>
-<div class="grid" id="lips-products"></div>
-</section>
-</div>
-
-<div id="hair" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Hair Care Collection</h2>
-<div class="grid" id="hair-products"></div>
-</section>
-</div>
-
-<div id="face" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Face Wash Collection</h2>
-<div class="grid" id="face-products"></div>
-</section>
-</div>
-
-<div id="perfume" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Perfume Collection</h2>
-<div class="grid" id="perfume-products"></div>
-</section>
-</div>
-
-<div id="nails" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<h2 class="heading">Nail Care Collection</h2>
-<div class="grid" id="nails-products"></div>
-</section>
-</div>
-
-<!-- ABOUT -->
-<div id="about" class="page">
-<section>
-<button class="btn back" onclick="showPage('home')">← Home</button>
-<div class="about">
-<h2>About PRIYANKA COSMETIC</h2>
-<p>Welcome to PRIYANKA COSMETIC.</p>
-<p>We offer cosmetic, beauty, skincare, makeup and personal care products.</p>
-<p>For product information, availability and orders, please contact us directly.</p>
-</div>
-</section>
-</div>
-
-<footer>
-<strong>PRIYANKA COSMETIC</strong>
-<p>Beauty | Skincare | Makeup | Personal Care</p>
-<p>Contact: +91 9973991384</p>
-<p>© 2026 PRIYANKA COSMETIC</p>
-</footer>
-
-const products=[
-{name:"Daily Face Wash",cat:"face",img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600"},
-{name:"Gentle Cleanser",cat:"face",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Vitamin C Serum",cat:"skincare",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Hydrating Moisturizer",cat:"skincare",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Daily Sunscreen",cat:"skincare",img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600"},
-{name:"Night Cream",cat:"skincare",img:"https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600"},
-{name:"Skin Care Cream",cat:"skincare",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Aloe Vera Gel",cat:"skincare",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Liquid Foundation",cat:"makeup",img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"},
-{name:"Compact Face Powder",cat:"makeup",img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"},
-{name:"Makeup Kit",cat:"makeup",img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600"},
-{name:"Blush Palette",cat:"makeup",img:"https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"},
-{name:"Eyeshadow Palette",cat:"makeup",img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600"},
-{name:"Kajal Pencil",cat:"makeup",img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=600"},
-{name:"Eyeliner",cat:"makeup",img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=600"},
-{name:"Mascara",cat:"makeup",img:"https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"},
-{name:"Red Lipstick",cat:"lips",img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"},
-{name:"Pink Lipstick",cat:"lips",img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"},
-{name:"Matte Lipstick",cat:"lips",img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"},
-{name:"Lip Gloss",cat:"lips",img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"},
-{name:"Lip Balm",cat:"lips",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Hair Shampoo",cat:"hair",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Hair Conditioner",cat:"hair",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Hair Oil",cat:"hair",img:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600"},
-{name:"Hair Serum",cat:"hair",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Floral Perfume",cat:"perfume",img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"},
-{name:"Elegant Perfume",cat:"perfume",img:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"},
-{name:"Nail Polish",cat:"nails",img:"https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600"},
-{name:"Nail Care Kit",cat:"nails",img:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600"},
-{name:"Makeup Brush Set",cat:"makeup",img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"}
-];
-
-const pageCategories={
-skincare:["skincare"],
-makeup:["makeup"],
-lips:["lips"],
-hair:["hair"],
-face:["face"],
-perfume:["perfume"],
-nails:["nails"]
+<footer><strong>PRIYANKA COSMETIC</strong><p>Beauty | Skincare | Makeup | Personal Care</p><p>Contact: +91 9973991384</p><p>© 2026 PRIYANKA COSMETIC</p></footer>
+<script>
+const PHONE="919973991384";
+const PER_PAGE=24;
+const photos={
+skincare:["https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600","https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600","https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600","https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"],
+makeup:["https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600","https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600","https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600","https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"],
+lips:["https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600","https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"],
+hair:["https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600","https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600"],
+perfume:["https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600","https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"],
+nails:["https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600","https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600"],
+face:["https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600","https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"]
 };
-
-function productCard(p,i){
-const id="order"+i;
-return `
-<article class="product">
-<img class="photo" src="${p.img}" alt="${p.name}" loading="lazy">
-<div class="details">
-<h3>${p.name}</h3>
-<p>Contact us for price and availability.</p>
-<button class="btn" onclick="toggleOrder('${id}')">Order Now</button>
-<div class="order-options" id="${id}">
-<a class="whatsapp" target="_blank" href="https://wa.me/${phone}?text=${encodeURIComponent('Hello PRIYANKA COSMETIC, I am interested in '+p.name+'. Please share price and details.')}">WhatsApp Order</a>
-<a class="call" href="tel:+919973991384">Call Now</a>
-</div>
-</div>
-</article>`;
-}
-
-function render(page){
-let list=products;
-if(pageCategories[page]){
-list=products.filter(p=>pageCategories[page].includes(p.cat));
-}
-if(page==="all"){
-const q=document.getElementById("search-all")?.value.toLowerCase()||"";
-list=products.filter(p=>p.name.toLowerCase().includes(q));
-}
-const container=document.getElementById(page+"-products");
-if(container){
-container.innerHTML=list.map((p,i)=>productCard(p,i)).join("");
-}
-}
-
-function showPage(page){
-document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
-document.getElementById(page).classList.add("active");
-if(page==="home"){
-document.getElementById("home-products").innerHTML=
-products.slice(0,8).map((p,i)=>productCard(p,i)).join("");
-}else{
-render(page);
-}
-window.scrollTo(0,0);
-}
-
-function toggleOrder(id){
-const box=document.getElementById(id);
-box.style.display=box.style.display==="block"?"none":"block";
-}
-const phone = "919973991384";
-
-const products = [
-{name:"Daily Face Wash",cat:"face",img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600"},
-{name:"Gentle Cleanser",cat:"face",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Vitamin C Face Serum",cat:"skincare",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Hydrating Moisturizer",cat:"skincare",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Daily Sunscreen SPF",cat:"skincare",img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600"},
-{name:"Night Repair Cream",cat:"skincare",img:"https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600"},
-{name:"Aloe Vera Gel",cat:"skincare",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Rose Face Toner",cat:"skincare",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Skin Care Cream",cat:"skincare",img:"https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600"},
-{name:"Under Eye Cream",cat:"skincare",img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600"},
-
-{name:"Liquid Foundation",cat:"makeup",img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"},
-{name:"Compact Face Powder",cat:"makeup",img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"},
-{name:"Professional Makeup Kit",cat:"makeup",img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600"},
-{name:"Blush Palette",cat:"makeup",img:"https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"},
-{name:"Eyeshadow Palette",cat:"makeup",img:"https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600"},
-{name:"Kajal Pencil",cat:"makeup",img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=600"},
-{name:"Waterproof Eyeliner",cat:"makeup",img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=600"},
-{name:"Volume Mascara",cat:"makeup",img:"https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600"},
-{name:"Makeup Brush Set",cat:"makeup",img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"},
-{name:"Makeup Primer",cat:"makeup",img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"},
-
-{name:"Red Matte Lipstick",cat:"lips",img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"},
-{name:"Pink Lipstick",cat:"lips",img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"},
-{name:"Nude Lipstick",cat:"lips",img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"},
-{name:"Glossy Lip Gloss",cat:"lips",img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"},
-{name:"Moisturizing Lip Balm",cat:"lips",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Liquid Lip Color",cat:"lips",img:"https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"},
-{name:"Lip Liner Pencil",cat:"lips",img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"},
-
-{name:"Hair Shampoo",cat:"hair",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Hair Conditioner",cat:"hair",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Nourishing Hair Oil",cat:"hair",img:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600"},
-{name:"Hair Growth Serum",cat:"hair",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Hair Mask",cat:"hair",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Hair Styling Cream",cat:"hair",img:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600"},
-{name:"Anti Dandruff Shampoo",cat:"hair",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-
-{name:"Floral Perfume",cat:"perfume",img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"},
-{name:"Elegant Perfume",cat:"perfume",img:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"},
-{name:"Fresh Body Mist",cat:"perfume",img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"},
-{name:"Luxury Fragrance",cat:"perfume",img:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"},
-{name:"Rose Body Spray",cat:"perfume",img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"},
-
-{name:"Red Nail Polish",cat:"nails",img:"https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600"},
-{name:"Pink Nail Polish",cat:"nails",img:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600"},
-{name:"Nail Care Kit",cat:"nails",img:"https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600"},
-{name:"Nail Polish Remover",cat:"nails",img:"https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=600"},
-
-{name:"Charcoal Face Wash",cat:"face",img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600"},
-{name:"Refreshing Face Wash",cat:"face",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"},
-{name:"Deep Cleansing Face Wash",cat:"face",img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600"},
-{name:"Brightening Face Serum",cat:"skincare",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600"},
-{name:"Hydrating Face Mask",cat:"skincare",img:"https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600"},
-{name:"Makeup Remover",cat:"makeup",img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"},
-{name:"Beauty Blender Sponge",cat:"makeup",img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"},
-{name:"Eyebrow Pencil",cat:"makeup",img:"https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=600"},
-{name:"Lip Care Set",cat:"lips",img:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"}
-];
-
-const pageCategories = {
-skincare:["skincare"],
-makeup:["makeup"],
-lips:["lips"],
-hair:["hair"],
-face:["face"],
-perfume:["perfume"],
-nails:["nails"]
+const templates={
+skincare:["Vitamin C Face Serum","Hydrating Moisturizer","Daily Sunscreen","Night Repair Cream","Aloe Vera Gel","Rose Face Toner","Under Eye Cream","Gentle Skin Cleanser","Face Moisturizer","Hydrating Face Mask","Brightening Serum","Day Cream"],
+makeup:["Liquid Foundation","Compact Face Powder","Professional Makeup Kit","Blush Palette","Eyeshadow Palette","Kajal Pencil","Waterproof Eyeliner","Volume Mascara","Makeup Brush Set","Makeup Primer","Concealer Stick","Highlighter Palette"],
+lips:["Red Matte Lipstick","Pink Lipstick","Nude Lipstick","Glossy Lip Gloss","Moisturizing Lip Balm","Liquid Lip Color","Lip Liner Pencil","Lip Care Set"],
+hair:["Hair Shampoo","Hair Conditioner","Nourishing Hair Oil","Hair Serum","Hair Mask","Hair Styling Cream","Anti Dandruff Shampoo","Hair Repair Treatment"],
+perfume:["Floral Perfume","Elegant Perfume","Fresh Body Mist","Luxury Fragrance","Rose Body Spray","Daily Wear Perfume"],
+nails:["Red Nail Polish","Pink Nail Polish","Nail Care Kit","Nail Polish Remover","Nail Art Set","Nail Strengthener"],
+face:["Daily Face Wash","Charcoal Face Wash","Refreshing Face Wash","Deep Cleansing Face Wash","Gentle Foaming Cleanser"]
 };
-
-function productCard(p,i){
-const id="order"+i;
-return `
-<article class="product">
-<img class="photo" src="${p.img}" alt="${p.name}" loading="lazy">
-<div class="details">
-<h3>${p.name}</h3>
-<p>Contact us for price and availability.</p>
-<button class="btn" onclick="toggleOrder('${id}')">Order Now</button>
-<div class="order-options" id="${id}">
-<a class="whatsapp" target="_blank" rel="noopener"
-href="https://wa.me/${phone}?text=${encodeURIComponent('Hello PRIYANKA COSMETIC, I am interested in '+p.name+'. Please share price and details.')}">WhatsApp Order</a>
-<a class="call" href="tel:+919973991384">Call Now</a>
-</div>
-</div>
-</article>`;
+// 20,000 catalogue entries are generated from editable product-name templates.
+// These are sample catalogue listings, not verified brands, stock or manufacturer SKUs.
+const categories=Object.keys(templates);
+const products=[];
+for(let i=0;i<20000;i++){
+ const cat=categories[i%categories.length];
+ const list=templates[cat];
+ const base=list[Math.floor(i/categories.length)%list.length];
+ const batch=Math.floor(i/list.length)+1;
+ products.push({id:i+1,name:base+" · Collection "+String(batch).padStart(3,"0"),cat,image:photos[cat][i%photos[cat].length]});
 }
-
-function render(page){
-let list=products;
-
-if(pageCategories[page]){
-list=products.filter(p=>pageCategories[page].includes(p.cat));
+let activeCategory="all",currentPage=1,filtered=products;
+function card(p){
+ const orderId="order-"+p.id;
+ const msg=encodeURIComponent("Hello PRIYANKA COSMETIC, I am interested in "+p.name+". Please share the price and availability.");
+ return `<article class="product"><img src="${p.image}" alt="${p.name}" loading="lazy"><div class="details"><h3>${p.name}</h3><p>Contact us for price and availability.</p><button class="btn" onclick="toggleOrder('${orderId}')">Order Now</button><div class="order-options" id="${orderId}"><a class="whatsapp" target="_blank" rel="noopener" href="https://wa.me/${PHONE}?text=${msg}">WhatsApp Order</a><a class="call" href="tel:+919973991384">Call Now</a></div></div></article>`;
 }
-
-if(page==="all"){
-const q=document.getElementById("search-all")?.value.toLowerCase()||"";
-list=products.filter(p=>p.name.toLowerCase().includes(q));
+function showHome(){
+ document.getElementById("homePage").classList.remove("hidden");
+ document.getElementById("catalogPage").classList.add("hidden");
+ document.getElementById("aboutSection").classList.remove("hidden");
+ window.scrollTo(0,0);
 }
-
-const container=document.getElementById(page+"-products");
-
-if(container){
-container.innerHTML=list.map((p,i)=>productCard(p,i)).join("");
+function showAll(){showCatalog("all")}
+function showCategory(cat){showCatalog(cat)}
+function showCatalog(cat){
+ activeCategory=cat;currentPage=1;
+ document.getElementById("homePage").classList.add("hidden");
+ document.getElementById("catalogPage").classList.remove("hidden");
+ document.getElementById("aboutSection").classList.add("hidden");
+ document.getElementById("catalogTitle").textContent=cat==="all"?"All Beauty Products":cat[0].toUpperCase()+cat.slice(1)+" Collection";
+ document.getElementById("searchBox").value="";
+ applySearch();window.scrollTo(0,0);
 }
+function applySearch(){
+ const q=document.getElementById("searchBox").value.toLowerCase().trim();
+ filtered=products.filter(p=>(activeCategory==="all"||p.cat===activeCategory)&&p.name.toLowerCase().includes(q));
+ const sort=document.getElementById("sortBox").value;
+ if(sort==="az")filtered.sort((a,b)=>a.name.localeCompare(b.name));
+ if(sort==="za")filtered.sort((a,b)=>b.name.localeCompare(a.name));
+ currentPage=1;renderPage();
 }
-
-function showPage(page){
-document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
-
-document.getElementById(page).classList.add("active");
-
-if(page==="home"){
-document.getElementById("home-products").innerHTML=
-products.slice(0,8).map((p,i)=>productCard(p,i)).join("");
-}else{
-render(page);
+function renderPage(){
+ const totalPages=Math.ceil(filtered.length/PER_PAGE);
+ const start=(currentPage-1)*PER_PAGE;
+ document.getElementById("catalogCount").textContent=filtered.length.toLocaleString()+" catalogue listings";
+ document.getElementById("productGrid").innerHTML=filtered.slice(start,start+PER_PAGE).map(card).join("")||"<p>No products found.</p>";
+ const pg=document.getElementById("pagination");pg.innerHTML="";
+ if(totalPages>1){
+  const prev=document.createElement("button");prev.textContent="Previous";prev.disabled=currentPage===1;prev.onclick=()=>{currentPage--;renderPage();window.scrollTo(0,0)};pg.appendChild(prev);
+  const label=document.createElement("span");label.textContent="Page "+currentPage+" of "+totalPages;pg.appendChild(label);
+  const next=document.createElement("button");next.textContent="Next";next.disabled=currentPage===totalPages;next.onclick=()=>{currentPage++;renderPage();window.scrollTo(0,0)};pg.appendChild(next);
+ }
 }
-
-window.scrollTo(0,0);
-}
-
-function toggleOrder(id){
-const box=document.getElementById(id);
-box.style.display=box.style.display==="block"?"none":"block";
-}
-
-showPage("home");
-
+function toggleOrder(id){const el=document.getElementById(id);el.style.display=el.style.display==="block"?"none":"block"}
+document.getElementById("popularGrid").innerHTML=products.slice(0,8).map(card).join("");
 </script>
 </body>
 </html>
