@@ -33,120 +33,7 @@ a{color:inherit}.announcement{background:var(--wine);color:#fff;text-align:cente
 </style>
 </head>
 <body>
-
-<!-- PRIYANKA COSMETICS PRODUCT PAGE -->
-<style>
-.pc-product{font-family:Arial,sans-serif;color:#292033;max-width:1100px;margin:30px auto;padding:20px}
-.pc-product *{box-sizing:border-box}
-.pc-product .product-box{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:#fff7fb;padding:22px;border-radius:18px;border:1px solid #f4d5e5}
-.pc-product .product-img{width:100%;height:420px;object-fit:cover;border-radius:15px;background:#fce6f1}
-.pc-product h1{color:#c21867;font-size:32px}
-.pc-product .tag{background:#e91e75;color:white;padding:7px 15px;border-radius:20px;display:inline-block}
-.pc-product .price{font-size:32px;color:#d41468;font-weight:bold}
-.pc-product .old-price{text-decoration:line-through;color:#888;font-size:18px}
-.pc-product .stock{color:#159447;font-weight:bold}
-.pc-product .description{line-height:1.8}
-.pc-product .quantity{padding:10px;width:75px;border:1px solid #ddd;border-radius:7px}
-.pc-product .action{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.pc-product .btn{padding:14px 20px;border:0;border-radius:9px;color:white;font-weight:bold;cursor:pointer;text-decoration:none;text-align:center}
-.pc-product .cart{background:#d41468}
-.pc-product .whatsapp{background:#159d4c}
-.pc-product .details{background:white;padding:20px;border-radius:12px;margin-top:20px;line-height:1.8}
-.pc-product h2{color:#c21867}
-@media(max-width:650px){
-.pc-product .product-box{grid-template-columns:1fr;padding:13px;gap:15px}
-.pc-product .product-img{height:300px}
-.pc-product h1{font-size:25px}
-.pc-product .price{font-size:27px}
-.pc-product .btn{flex:1}
-}
-</style>
-
-<section class="pc-product">
-<div class="product-box">
-
-<div>
-<img class="product-img"
-src="beauty-cream.png"
-alt="Priyanka Cosmetics Beauty Cream - Original Product Photo">
-</div>
-
-<div>
-<span class="tag">PRIYANKA COSMETICS</span>
-
-<h1>Priyanka Beauty Cream</h1>
-
-<p>Beauty & Personal Care</p>
-
-<p>⭐ ⭐ ⭐ ⭐ ⭐</p>
-
-<div>
-<span class="price">₹199</span>
-<span class="old-price">₹299</span>
-</div>
-
-<p class="stock">✓ Check availability before ordering</p>
-
-<p class="description">
-Discover our beauty cream product with Priyanka Cosmetics.
-Explore product details and contact us for more information
-about ingredients, usage and availability.
-</p>
-
-<label>Quantity:</label>
-<input class="quantity" id="pcQty"
-type="number" min="1" value="1">
-
-<div class="action">
-<button class="btn cart" onclick="pcAddCart()">
-🛒 Add to Cart
-</button>
-
-<a class="btn whatsapp"
-id="pcOrder"
-href="https://wa.me/919973991384"
-target="_blank">
-Order on WhatsApp
-</a>
-</div>
-
-<p>📞 Contact: +91 9973991384</p>
-</div>
-</div>
-
-<div class="details">
-<h2>Product Description</h2>
-<p>Priyanka Cosmetics presents its Beauty Cream product.
-Please check the actual product packaging for ingredients,
-directions and suitability before use.</p>
-
-<h2>Why Choose Priyanka Cosmetics?</h2>
-<ul>
-<li>Customer support</li>
-<li>Product information before ordering</li>
-<li>Phone and WhatsApp ordering</li>
-<li>Beauty and personal care products</li>
-</ul>
-
-<h2>About Our Business</h2>
-<p>Priyanka Cosmetics is operated by PRIYANKA RAI.</p>
-</div>
-</section>
-
-<script>
-function pcAddCart(){
- const qty=Math.max(1,parseInt(document.getElementById("pcQty").value)||1);
- alert(qty+" Beauty Cream item(s) selected. Please order through WhatsApp.");
-}
-document.getElementById("pcOrder").onclick=function(){
- const qty=Math.max(1,parseInt(document.getElementById("pcQty").value)||1);
- this.href="https://wa.me/919973991384?text="+
- encodeURIComponent("Hello Priyanka Cosmetics, I want to enquire about Priyanka Beauty Cream. Quantity: "+qty);
-};
-</script>
-<!-- END PRODUCT PAGE -->
-  
-  <div class="announcement">BEAUTY • SKINCARE • MAKEUP &nbsp; | &nbsp; Easy ordering by phone or WhatsApp</div>
+ <div class="announcement">BEAUTY • SKINCARE • MAKEUP &nbsp; | &nbsp; Easy ordering by phone or WhatsApp</div>
 <header class="header">
   <a class="brand" href="#home" style="text-decoration:none">PRIYANKA COSMETICS<span>BEAUTY & CARE STORE</span></a>
   <div class="search"><input id="topSearch" type="search" placeholder="Search skincare, lipstick, perfume..." oninput="syncSearch(this.value)"><button onclick="goProducts()">⌕</button></div>
@@ -380,6 +267,118 @@ render(1);
 </div>
 <!-- END PRIYANKA COSMETICS -->
 </script>
+
+<!-- PRIYANKA COSMETICS PRODUCT PAGE -->
+<style>
+.pc-product{font-family:Arial,sans-serif;color:#292033;max-width:1100px;margin:30px auto;padding:20px}
+.pc-product *{box-sizing:border-box}
+.pc-product .product-box{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:#fff7fb;padding:22px;border-radius:18px;border:1px solid #f4d5e5}
+.pc-product .product-img{width:100%;height:420px;object-fit:cover;border-radius:15px;background:#fce6f1}
+.pc-product h1{color:#c21867;font-size:32px}
+.pc-product .tag{background:#e91e75;color:white;padding:7px 15px;border-radius:20px;display:inline-block}
+.pc-product .price{font-size:32px;color:#d41468;font-weight:bold}
+.pc-product .old-price{text-decoration:line-through;color:#888;font-size:18px}
+.pc-product .stock{color:#159447;font-weight:bold}
+.pc-product .description{line-height:1.8}
+.pc-product .quantity{padding:10px;width:75px;border:1px solid #ddd;border-radius:7px}
+.pc-product .action{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.pc-product .btn{padding:14px 20px;border:0;border-radius:9px;color:white;font-weight:bold;cursor:pointer;text-decoration:none;text-align:center}
+.pc-product .cart{background:#d41468}
+.pc-product .whatsapp{background:#159d4c}
+.pc-product .details{background:white;padding:20px;border-radius:12px;margin-top:20px;line-height:1.8}
+.pc-product h2{color:#c21867}
+@media(max-width:650px){
+.pc-product .product-box{grid-template-columns:1fr;padding:13px;gap:15px}
+.pc-product .product-img{height:300px}
+.pc-product h1{font-size:25px}
+.pc-product .price{font-size:27px}
+.pc-product .btn{flex:1}
+}
+</style>
+
+<section class="pc-product">
+<div class="product-box">
+
+<div>
+<img class="product-img"
+src="beauty-cream.png"
+alt="Priyanka Cosmetics Beauty Cream - Original Product Photo">
+</div>
+
+<div>
+<span class="tag">PRIYANKA COSMETICS</span>
+
+<h1>Priyanka Beauty Cream</h1>
+
+<p>Beauty & Personal Care</p>
+
+<p>⭐ ⭐ ⭐ ⭐ ⭐</p>
+
+<div>
+<span class="price">₹199</span>
+<span class="old-price">₹299</span>
+</div>
+
+<p class="stock">✓ Check availability before ordering</p>
+
+<p class="description">
+Discover our beauty cream product with Priyanka Cosmetics.
+Explore product details and contact us for more information
+about ingredients, usage and availability.
+</p>
+
+<label>Quantity:</label>
+<input class="quantity" id="pcQty"
+type="number" min="1" value="1">
+
+<div class="action">
+<button class="btn cart" onclick="pcAddCart()">
+🛒 Add to Cart
+</button>
+
+<a class="btn whatsapp"
+id="pcOrder"
+href="https://wa.me/919973991384"
+target="_blank">
+Order on WhatsApp
+</a>
+</div>
+
+<p>📞 Contact: +91 9973991384</p>
+</div>
+</div>
+
+<div class="details">
+<h2>Product Description</h2>
+<p>Priyanka Cosmetics presents its Beauty Cream product.
+Please check the actual product packaging for ingredients,
+directions and suitability before use.</p>
+
+<h2>Why Choose Priyanka Cosmetics?</h2>
+<ul>
+<li>Customer support</li>
+<li>Product information before ordering</li>
+<li>Phone and WhatsApp ordering</li>
+<li>Beauty and personal care products</li>
+</ul>
+
+<h2>About Our Business</h2>
+<p>Priyanka Cosmetics is operated by PRIYANKA RAI.</p>
+</div>
+</section>
+
+<script>
+function pcAddCart(){
+ const qty=Math.max(1,parseInt(document.getElementById("pcQty").value)||1);
+ alert(qty+" Beauty Cream item(s) selected. Please order through WhatsApp.");
+}
+document.getElementById("pcOrder").onclick=function(){
+ const qty=Math.max(1,parseInt(document.getElementById("pcQty").value)||1);
+ this.href="https://wa.me/919973991384?text="+
+ encodeURIComponent("Hello Priyanka Cosmetics, I want to enquire about Priyanka Beauty Cream. Quantity: "+qty);
+};
+</script>
+<!-- END PRODUCT PAGE -->
 </body>
 </html>
 
